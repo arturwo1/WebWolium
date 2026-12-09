@@ -3566,7 +3566,9 @@ a.msg-preview__channel:hover {
   display: block;
 }
 
-.home-slide-track.is-animating>.home-panel,
+.home-slide-track.is-animating>.home-panel.is-active,
+.home-slide-track.is-animating>.home-panel.is-leaving-to-left,
+.home-slide-track.is-animating>.home-panel.is-leaving-to-right,
 .home-slide-track.is-animating>.home-subpanel {
   display: block;
   position: absolute;
@@ -6129,4 +6131,189 @@ html.pt-enter-shell.pt-ready .topbar {
 
 .st-chip.is-drop-target {
   outline: 2px solid rgb(var(--rgb-primary));
+}
+
+
+/* TrackWolium — static screenshots and existing home accordion controls. */
+.home-trackwolium-downloads {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.home-trackwolium-download-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--gap);
+  align-items: start;
+}
+
+.home-trackwolium-download-grid .home-accordion__item {
+  margin-bottom: 0;
+}
+
+.home-trackwolium-files:not([hidden]) {
+  display: grid;
+  gap: 12px;
+}
+
+.home-trackwolium-file {
+  min-width: 0;
+}
+
+.home-trackwolium-file .btn {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.home-trackwolium-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.home-trackwolium-security {
+  padding: 14px;
+  border: var(--line);
+  border-radius: var(--r-md);
+  background: var(--c-panel2);
+}
+
+/* Keep the TrackWolium feature rows compact without changing the other tabs. */
+.home-panel[data-panel="trackwolium"] .home-demo-split {
+  align-items: center;
+  gap: clamp(12px, 2vw, 24px);
+}
+
+.home-panel[data-panel="trackwolium"] .home-demo-split > .fly-anchor:first-child {
+  flex: .85 1 0;
+}
+
+.home-panel[data-panel="trackwolium"] .home-demo-split > .fly-anchor:last-child {
+  flex: 1.15 1 0;
+}
+
+.home-trackwolium-shots {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  align-items: center;
+  justify-items: center;
+}
+
+/* The grid itself is not a floating card. Each screenshot flies separately. */
+.home-trackwolium-shot-slot {
+  --shot-max-height: 160px;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.home-trackwolium-shot-slot:first-child {
+  --shot-max-height: 340px;
+  grid-column: 1 / -1;
+}
+
+.home-trackwolium-shot-slot:nth-child(2):last-child {
+  --shot-max-height: 240px;
+  grid-column: 1 / -1;
+}
+
+.home-trackwolium-shot {
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  justify-items: center;
+}
+
+/* Do not highlight the invisible caption/layout area on hover. */
+.home-trackwolium-shot.fly-inner:hover {
+  box-shadow: none;
+}
+
+.home-trackwolium-shot a {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  min-width: 0;
+  border: var(--line);
+  border-radius: var(--r-md);
+  background: var(--c-panel2);
+  box-shadow: 0 10px 24px rgba(var(--rgb-black), .22);
+  overflow: hidden;
+  cursor: zoom-in;
+  transition: border-color .16s ease, box-shadow .16s ease;
+}
+
+.home-trackwolium-shot img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: var(--shot-max-height);
+  object-fit: contain;
+}
+
+.home-trackwolium-shot a:hover {
+  border-color: rgba(var(--rgb-primary), .45);
+  box-shadow: 0 14px 28px rgba(var(--rgb-black), .18),
+    0 0 0 1px rgba(var(--rgb-primary), .06) inset;
+}
+
+.home-trackwolium-shot figcaption {
+  padding: 6px 4px 0;
+  max-width: 100%;
+  color: var(--c-muted);
+  font-size: 12px;
+  line-height: 1.4;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+/* The existing demo column is an inline-size container. Respond to its
+   actual width, not the viewport (the sidebar can change the available space). */
+@container (min-width: 500px) {
+  .home-trackwolium-shots:has(> .home-trackwolium-shot-slot:nth-child(2)) {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  }
+
+  .home-trackwolium-shots:has(> .home-trackwolium-shot-slot:nth-child(2)) > .home-trackwolium-shot-slot {
+    grid-column: auto;
+  }
+
+  .home-trackwolium-shots:has(> .home-trackwolium-shot-slot:nth-child(3)) > .home-trackwolium-shot-slot:first-child {
+    grid-row: span 2;
+  }
+}
+
+@container (max-width: 299px) {
+  .home-trackwolium-shots {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 1000px) {
+  .home-panel[data-panel="trackwolium"] .home-demo-split {
+    flex-direction: column !important;
+  }
+
+  .home-panel[data-panel="trackwolium"] .home-demo-split > .fly-anchor:first-child,
+  .home-panel[data-panel="trackwolium"] .home-demo-split > .fly-anchor:last-child {
+    flex: 0 1 auto;
+    width: 100%;
+  }
+}
+
+.news-badge[data-tone="TrackWolium"],
+.news-chip[data-value="TrackWolium"] {
+  border: 1px solid rgba(var(--rgb-primary), .30);
+  background: rgba(var(--rgb-primary), .14);
+  color: var(--c-text);
+}
+
+@media (max-width: 560px) {
+  .home-trackwolium-download-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }

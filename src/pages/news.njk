@@ -1,7 +1,7 @@
 ---
 layout: app.njk
 title: News
-description: Latest updates, changelogs and announcements for Wolium Discord bot.
+description: Latest updates, changelogs and announcements for Wolium, WebWolium and TrackWolium.
 pageId: news
 permalink: /news/
 ---
@@ -11,6 +11,7 @@ permalink: /news/
 {% macro newsLabelKey(value) -%}
   {%- if value == "WebWolium" -%}WebWolium
   {%- elif value == "Wolium" -%}Wolium
+  {%- elif value == "TrackWolium" -%}TrackWolium
   {%- elif value == "Critical" -%}news.priority.critical
   {%- elif value == "Important" -%}news.priority.important
   {%- elif value == "News" -%}news.priority.news
@@ -103,6 +104,7 @@ permalink: /news/
         <div class="news-chip-row" data-filter-group="source">
           <button class="news-chip" type="button" data-value="WebWolium">WebWolium</button>
           <button class="news-chip" type="button" data-value="Wolium">Wolium</button>
+          <button class="news-chip" type="button" data-value="TrackWolium">TrackWolium</button>
         </div>
       </fieldset>
 

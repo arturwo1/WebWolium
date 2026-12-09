@@ -1,0 +1,126 @@
+{% import "partials/nodeRenderer.njk" as nodeRenderer %}
+
+<div class="fly-anchor"><div class="fly-reveal"><div class="fly-inner">
+  <div class="home-panel-lead" data-i18n="home.trackwolium.lead">{{ "home.trackwolium.lead" | t }}</div>
+</div></div></div>
+
+<div class="home-node home-accordion home-trackwolium-downloads">
+  <div class="fly-anchor"><div class="fly-reveal"><div class="fly-inner fly-frame fly-frame--tight">
+    <div class="home-node__title" data-i18n="home.trackwolium.download.title">{{ "home.trackwolium.download.title" | t }}</div>
+    <p class="home-leaf__short" data-i18n="home.trackwolium.download.subtitle">{{ "home.trackwolium.download.subtitle" | t }}</p>
+  </div></div></div>
+  <div class="home-trackwolium-download-grid">
+    <div class="fly-anchor"><div class="fly-reveal"><div class="fly-inner">
+      <div class="home-accordion__item" data-accordion-item>
+        <button type="button" class="home-accordion__trigger" data-accordion-trigger aria-expanded="false" aria-controls="trackwolium-download-windows">
+          <span class="home-accordion__label" data-i18n="home.trackwolium.download.windows">{{ "home.trackwolium.download.windows" | t }}</span>
+          <span class="home-accordion__chevron" aria-hidden="true">
+            <svg class="icon home-accordion__chevron-down"><use href="#down"></use></svg>
+            <svg class="icon home-accordion__chevron-up"><use href="#top"></use></svg>
+          </span>
+        </button>
+        <div class="home-accordion__panel home-trackwolium-files" data-accordion-panel id="trackwolium-download-windows" hidden>
+          <div class="home-trackwolium-file">
+            <a class="btn" href="https://github.com/arturwo1/TrackWolium/releases/latest/download/WoliumSetup.exe">WoliumSetup.exe</a>
+            <p class="home-leaf__short" data-i18n="home.trackwolium.download.windows.file1">{{ "home.trackwolium.download.windows.file1" | t }}</p>
+          </div>
+          <div class="home-trackwolium-file">
+            <a class="btn" href="https://github.com/arturwo1/TrackWolium/releases/latest/download/Wolium.msix">Wolium.msix</a>
+            <p class="home-leaf__short" data-i18n="home.trackwolium.download.windows.file2">{{ "home.trackwolium.download.windows.file2" | t }}</p>
+          </div>
+        </div>
+      </div>
+    </div></div></div>
+    <div class="fly-anchor"><div class="fly-reveal"><div class="fly-inner">
+      <div class="home-accordion__item" data-accordion-item>
+        <button type="button" class="home-accordion__trigger" data-accordion-trigger aria-expanded="false" aria-controls="trackwolium-download-android">
+          <span class="home-accordion__label" data-i18n="home.trackwolium.download.android">{{ "home.trackwolium.download.android" | t }}</span>
+          <span class="home-accordion__chevron" aria-hidden="true">
+            <svg class="icon home-accordion__chevron-down"><use href="#down"></use></svg>
+            <svg class="icon home-accordion__chevron-up"><use href="#top"></use></svg>
+          </span>
+        </button>
+        <div class="home-accordion__panel home-trackwolium-files" data-accordion-panel id="trackwolium-download-android" hidden>
+          <div class="home-trackwolium-file">
+            <a class="btn" href="https://github.com/arturwo1/TrackWolium/releases/latest/download/Wolium.apk">Wolium.apk</a>
+            <p class="home-leaf__short" data-i18n="home.trackwolium.download.android.file1">{{ "home.trackwolium.download.android.file1" | t }}</p>
+          </div>
+          <div class="home-trackwolium-file">
+            <a class="btn" href="https://github.com/arturwo1/TrackWolium/releases/latest/download/Wolium.aab">Wolium.aab</a>
+            <p class="home-leaf__short" data-i18n="home.trackwolium.download.android.file2">{{ "home.trackwolium.download.android.file2" | t }}</p>
+          </div>
+        </div>
+      </div>
+    </div></div></div>
+    <div class="fly-anchor"><div class="fly-reveal"><div class="fly-inner">
+      <div class="home-accordion__item" data-accordion-item>
+        <button type="button" class="home-accordion__trigger" data-accordion-trigger aria-expanded="false" aria-controls="trackwolium-download-linux">
+          <span class="home-accordion__label" data-i18n="home.trackwolium.download.linux">{{ "home.trackwolium.download.linux" | t }}</span>
+          <span class="home-accordion__chevron" aria-hidden="true">
+            <svg class="icon home-accordion__chevron-down"><use href="#down"></use></svg>
+            <svg class="icon home-accordion__chevron-up"><use href="#top"></use></svg>
+          </span>
+        </button>
+        <div class="home-accordion__panel home-trackwolium-files" data-accordion-panel id="trackwolium-download-linux" hidden>
+          <div class="home-trackwolium-file">
+            <a class="btn" href="https://github.com/arturwo1/TrackWolium/releases/latest/download/Wolium-linux-x86_64.tar.gz">Wolium-linux-x86_64.tar.gz</a>
+            <p class="home-leaf__short" data-i18n="home.trackwolium.download.linux.file1">{{ "home.trackwolium.download.linux.file1" | t }}</p>
+          </div>
+        </div>
+      </div>
+    </div></div></div>
+    <div class="fly-anchor"><div class="fly-reveal"><div class="fly-inner">
+      <div class="home-accordion__item" data-accordion-item>
+        <button type="button" class="home-accordion__trigger" data-accordion-trigger aria-expanded="false" aria-controls="trackwolium-download-macos">
+          <span class="home-accordion__label" data-i18n="home.trackwolium.download.macos">{{ "home.trackwolium.download.macos" | t }}</span>
+          <span class="home-accordion__chevron" aria-hidden="true">
+            <svg class="icon home-accordion__chevron-down"><use href="#down"></use></svg>
+            <svg class="icon home-accordion__chevron-up"><use href="#top"></use></svg>
+          </span>
+        </button>
+        <div class="home-accordion__panel home-trackwolium-files" data-accordion-panel id="trackwolium-download-macos" hidden>
+          <div class="home-trackwolium-file">
+            <a class="btn" href="https://github.com/arturwo1/TrackWolium/releases/latest/download/Wolium-macos.dmg">Wolium-macos.dmg</a>
+            <p class="home-leaf__short" data-i18n="home.trackwolium.download.macos.file1">{{ "home.trackwolium.download.macos.file1" | t }}</p>
+          </div>
+          <div class="home-trackwolium-file">
+            <a class="btn" href="https://github.com/arturwo1/TrackWolium/releases/latest/download/Wolium-macos.zip" data-i18n="home.trackwolium.download.macos.file2.name">ZIP archive</a>
+            <p class="home-leaf__short" data-i18n="home.trackwolium.download.macos.file2">{{ "home.trackwolium.download.macos.file2" | t }}</p>
+          </div>
+        </div>
+      </div>
+    </div></div></div>
+  </div>
+  <div class="fly-anchor"><div class="fly-reveal"><div class="fly-inner fly-frame fly-frame--minor">
+    <div class="home-trackwolium-links">
+      <a class="btn" href="https://github.com/arturwo1/TrackWolium/releases/latest/download/SHA256SUMS.txt" data-i18n="home.trackwolium.download.verify">{{ "home.trackwolium.download.verify" | t }}</a>
+      <a class="btn" href="https://github.com/arturwo1/TrackWolium/releases/latest" target="_blank" rel="noopener" data-i18n="home.trackwolium.download.latest">{{ "home.trackwolium.download.latest" | t }}</a>
+    </div>
+  </div></div></div>
+  <div class="fly-anchor"><div class="fly-reveal"><div class="fly-inner home-trackwolium-security">
+    <div class="home-leaf__teaser" data-i18n="home.trackwolium.download.security.title">{{ "home.trackwolium.download.security.title" | t }}</div>
+    <p class="home-leaf__short" data-i18n="home.trackwolium.download.security.text">{{ "home.trackwolium.download.security.text" | t }}</p>
+  </div></div></div>
+</div>
+
+<div class="fly-anchor"><div class="fly-reveal"><div class="fly-inner fly-frame fly-frame--tight">
+  <div class="home-node__title" data-i18n="home.trackwolium.features.title">{{ "home.trackwolium.features.title" | t }}</div>
+</div></div></div>
+<div class="home-features">
+  {% for node in homeFeatures.trackwolium %}
+    {{ nodeRenderer.renderNode(node, "trackwolium", "user", [], locales=i18n_locales) }}
+  {% endfor %}
+</div>
+
+<div class="fly-anchor"><div class="fly-reveal"><div class="fly-inner">
+  <div class="home-panel-lead" data-i18n="home.trackwolium.platforms">{{ "home.trackwolium.platforms" | t }}</div>
+</div></div></div>
+<div class="fly-anchor"><div class="fly-reveal"><div class="fly-inner fly-frame fly-frame--minor">
+  <div class="home-trackwolium-links">
+    <a class="btn" href="https://github.com/arturwo1/TrackWolium" target="_blank" rel="noopener" data-i18n="home.trackwolium.links.repository">{{ "home.trackwolium.links.repository" | t }}</a>
+    <a class="btn" href="https://github.com/arturwo1/TrackWolium/releases" target="_blank" rel="noopener" data-i18n="home.trackwolium.links.releases">{{ "home.trackwolium.links.releases" | t }}</a>
+    <a class="btn" href="https://github.com/arturwo1/TrackWolium/issues" target="_blank" rel="noopener" data-i18n="home.trackwolium.links.issues">{{ "home.trackwolium.links.issues" | t }}</a>
+    <a class="btn" href="/news/?source=TrackWolium" data-i18n="home.trackwolium.links.news">{{ "home.trackwolium.links.news" | t }}</a>
+  </div>
+  <p class="home-leaf__short" data-i18n="home.trackwolium.outro">{{ "home.trackwolium.outro" | t }}</p>
+</div></div></div>

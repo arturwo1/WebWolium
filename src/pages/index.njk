@@ -75,15 +75,18 @@ permalink: /
   <article class="card section home-main-tabs fly-void" id="homeMainTabs">
 
     <div class="fly-anchor"><div class="fly-reveal"><div class="fly-inner fly-frame fly-frame--minor">
-      <div class="home-tabbar-lead" data-i18n="home.tabs.lead">Wolium is the Discord bot itself. WebWolium is the website that goes with it — dashboards, charts, and account settings in your browser.</div>
+      <div class="home-tabbar-lead"><span data-i18n="home.tabs.lead">Wolium is me, the Discord bot. WebWolium is my site: dashboards, charts, and account settings, right in your browser.</span> <span data-i18n="home.tabs.trackwolium_lead">And if you want to see what you do outside Discord, there's TrackWolium — a separate activity tracker that keeps your stats local.</span></div>
     </div></div></div>
 
-    <div class="home-tabbar" role="tablist" data-i18n-attr="aria-label: home.tabs.aria" aria-label="Wolium / WebWolium">
+    <div class="home-tabbar" role="tablist" data-i18n-attr="aria-label: home.tabs.aria" aria-label="Wolium / WebWolium / TrackWolium">
       <div class="fly-anchor"><div class="fly-reveal"><div class="fly-inner">
         <button class="home-tab is-active" type="button" role="tab" aria-selected="true" data-target="wolium" data-i18n="home.tabs.wolium">Wolium</button>
       </div></div></div>
       <div class="fly-anchor"><div class="fly-reveal"><div class="fly-inner">
         <button class="home-tab" type="button" role="tab" aria-selected="false" data-target="webwolium" data-i18n="home.tabs.webwolium">WebWolium</button>
+      </div></div></div>
+      <div class="fly-anchor"><div class="fly-reveal"><div class="fly-inner">
+        <button class="home-tab" type="button" role="tab" aria-selected="false" data-target="trackwolium" data-i18n="home.tabs.trackwolium">TrackWolium</button>
       </div></div></div>
     </div>
 
@@ -193,6 +196,10 @@ permalink: /
         <div class="home-panel-lead" data-i18n="home.webwolium.outro">Log in with Discord to unlock the full dashboard.</div>
       </div></div></div>
 
+    </div>
+
+    <div class="home-panel" data-panel="trackwolium">
+      {% include "partials/home/trackwolium.njk" %}
     </div>
 
     </div>

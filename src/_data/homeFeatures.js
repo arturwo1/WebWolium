@@ -181,5 +181,20 @@ export default function () {
       { id: "servers-list-user", display: "leaf", category: "social", audience: ["user"], reveal: "none", text: { teaser: true, short: true }, meta: { widget: "servers-demo" } },
       { id: "account-settings", display: "leaf", category: "privacy", audience: ["user"], reveal: "none", text: { teaser: true, short: true, full: true }, meta: { widget: "settings-account-demo" } },
     ],
+
+    trackwolium: [
+      { id: "activity", display: "leaf", audience: ["user"], reveal: "none", text: { teaser: true, short: true, full: true }, meta: { screenshots: [{ id: "activity-overview", file: "activity-overview.png" }] } },
+      { id: "charts", display: "leaf", audience: ["user"], reveal: "none", text: { teaser: true, short: true, full: true }, meta: { screenshots: [{ id: "chart-forecast", file: "chart-forecast.png" }, { id: "chart-options", file: "chart-options.png" }, { id: "chart-tooltip", file: "chart-tooltip.png" }] } },
+      { id: "applications", display: "leaf", audience: ["user"], reveal: "none", text: { teaser: true, short: true, full: true }, meta: { screenshots: [{ id: "categories", file: "categories.png" }, { id: "application-menu", file: "application-menu.png" }, { id: "daily-limits", file: "daily-limits.png" }] } },
+      { id: "system", display: "leaf", audience: ["user"], reveal: "none", text: { teaser: true, short: true, full: true }, meta: { screenshots: [{ id: "system-resources", file: "system-resources.png" }, { id: "system-totals", file: "system-totals.png" }, { id: "system-power-battery", file: "system-power-battery.png" }] } },
+      { id: "collection", display: "leaf", audience: ["user"], reveal: "none", text: { teaser: true, short: true, full: true }, meta: { screenshots: [{ id: "collection-settings", file: "collection-settings.png" }] } },
+      { id: "browser", display: "leaf", audience: ["user"], reveal: "none", text: { teaser: true, short: true, full: true }, meta: { screenshots: [{ id: "browser-history", file: "browser-history.png" }, { id: "browser-extension", file: "browser-extension.png" }, { id: "browser-setup", file: "browser-setup.png" }] } },
+      { id: "sync", display: "leaf", audience: ["user"], reveal: "none", text: { teaser: true, short: true, full: true }, meta: { screenshots: [{ id: "sync-settings", file: "sync-settings.png" }, { id: "device-filter", file: "device-filter.png" }] } },
+      { id: "discord", display: "leaf", audience: ["user"], reveal: "none", text: { teaser: true, short: true, full: true }, meta: { screenshots: [{ id: "discord-activity", file: "discord-activity.png" }] } },
+      { id: "export", display: "leaf", audience: ["user"], reveal: "none", text: { teaser: true, short: true, full: true }, meta: { screenshots: [{ id: "export-period", file: "export-period.png" }, { id: "export-metrics", file: "export-metrics.png" }] } },
+      { id: "integrations", display: "leaf", audience: ["user"], reveal: "none", text: { teaser: true, short: true, full: true }, meta: { screenshots: [{ id: "obs-widget", file: "obs-widget.png" }, { id: "local-api", file: "local-api.png" }] } },
+      { id: "privacy", display: "leaf", audience: ["user"], reveal: "none", text: { teaser: true, short: true, full: true }, meta: { screenshots: [{ id: "privacy-policy", file: "privacy-policy.png" }] } },
+      { id: "background", display: "leaf", audience: ["user"], reveal: "none", text: { teaser: true, short: true, full: true }, meta: { screenshots: [{ id: "system-tray", file: "system-tray.png" }] } },
+    ],
   };
 }

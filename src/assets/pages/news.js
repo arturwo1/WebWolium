@@ -25,7 +25,7 @@ function formatNewsDate(rawDate) {
 export async function initNewsPage() {
   const pageSize = 7;
   const allowed = {
-    source: ["WebWolium", "Wolium"],
+    source: ["WebWolium", "Wolium", "TrackWolium"],
     priority: ["Critical", "Important", "News", "Misc"],
     kind: ["ChangeLog", "Other"],
     time: ["all", "7d", "30d", "90d", "365d"]
@@ -65,6 +65,7 @@ export async function initNewsPage() {
   function toneKey(value) {
     if (value === "WebWolium") return "WebWolium";
     if (value === "Wolium") return "Wolium";
+    if (value === "TrackWolium") return "TrackWolium";
     if (value === "Critical") return "news.priority.critical";
     if (value === "Important") return "news.priority.important";
     if (value === "News") return "news.priority.news";

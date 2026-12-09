@@ -8,7 +8,24 @@
 
 {% macro renderDemoWidget(node, leafKeyBase, locales) %}
   {% set teaserKey = leafKeyBase + ".teaser" %}
-  {% if node.meta.widget == "profile-demo" %}
+  {% if node.meta.screenshots %}
+    <div class="home-trackwolium-shots">
+      {% for shot in node.meta.screenshots %}
+        {% set shotKey = leafKeyBase + ".shots." + shot.id %}
+        {% set shotPath = "/assets/trackwolium/screenshots/" + shot.file %}
+        <div class="fly-anchor home-trackwolium-shot-slot">
+          <div class="fly-reveal">
+            <figure class="fly-inner home-trackwolium-shot">
+              <a href="{{ shotPath }}" target="_blank" rel="noopener">
+                <img src="{{ shotPath }}" alt="{{ shotKey | t }}" data-i18n-attr="alt: {{ shotKey }}" loading="lazy" decoding="async" eleventy:ignore>
+              </a>
+              <figcaption data-i18n="{{ shotKey }}">{{ shotKey | t }}</figcaption>
+            </figure>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  {% elif node.meta.widget == "profile-demo" %}
     <div class="home-shot home-shot--profile-demo" data-widget="profile-demo">
       {{ profileCard.renderProfileCard(false, demoProfileSeed) }}
     </div>
@@ -134,9 +151,16 @@
       {% endif %}
     </div></div></div>
 
-    <div class="fly-anchor"><div class="fly-reveal"><div class="fly-inner fly-inner--static home-demo-split__demo">
-      {{ renderDemoWidget(node, leafKeyBase, locales) }}
-    </div></div></div>
+    {% if node.meta.screenshots %}
+      {# Layout only: each screenshot has its own fly-reveal / fly-inner. #}
+      <div class="fly-anchor"><div class="home-demo-split__demo">
+        {{ renderDemoWidget(node, leafKeyBase, locales) }}
+      </div></div>
+    {% else %}
+      <div class="fly-anchor"><div class="fly-reveal"><div class="fly-inner fly-inner--static home-demo-split__demo">
+        {{ renderDemoWidget(node, leafKeyBase, locales) }}
+      </div></div></div>
+    {% endif %}
   </div>
 
 {% elif skipFlyWrap %}

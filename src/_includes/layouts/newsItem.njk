@@ -5,6 +5,7 @@ layout: app.njk
 {% macro newsLabelKey(value) -%}
   {%- if value == "WebWolium" -%}WebWolium
   {%- elif value == "Wolium" -%}Wolium
+  {%- elif value == "TrackWolium" -%}TrackWolium
   {%- elif value == "Critical" -%}news.priority.critical
   {%- elif value == "Important" -%}news.priority.important
   {%- elif value == "News" -%}news.priority.news
