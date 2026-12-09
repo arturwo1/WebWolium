@@ -7,9 +7,5 @@
   from = "/profile/*"
   to = "/profile/"
   status = 200
-[[plugins]]
-  package = "@netlify/plugin-sitemap"
-  [plugins.inputs]
-    buildDir = "_site"
 [functions]
   directory = "netlify/functions"
